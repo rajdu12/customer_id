@@ -5,7 +5,7 @@ A web service that identifies and tracks customer identity across multiple purch
 ## 🚀 Live Endpoint
 
 ```
-POST https://<your-deployed-url>/identify
+https://customer-id.onrender.com/identify
 ```
 
 ---
